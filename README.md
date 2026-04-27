@@ -1,0 +1,2 @@
+# weclaw-test
+for wechat
